@@ -187,13 +187,6 @@ body {
   line-height: 1.4;
 }
 
-.option-btn:hover:not(:disabled) {
-  border-color: var(--secondary-color);
-  background-color: rgba(78, 205, 196, 0.05);
-  transform: translateY(-2px);
-  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
-}
-
 .option-btn:disabled {
   opacity: 0.7;
   cursor: not-allowed;
@@ -295,10 +288,25 @@ body {
   box-shadow: 0 4px 15px rgba(255, 107, 107, 0.4);
 }
 
-.primary-btn:hover {
-  background-color: var(--primary-hover);
-  transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(255, 107, 107, 0.6);
+
+@media (hover: hover) {
+  .option-btn:hover:not(:disabled) {
+    border-color: var(--secondary-color);
+    background-color: rgba(78, 205, 196, 0.05);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  }
+
+  .primary-btn:hover {
+    background-color: var(--primary-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 107, 107, 0.6);
+  }
+  
+  .option-btn.primary-btn:hover:not(:disabled) {
+    background-color: var(--primary-hover);
+    border: none;
+  }
 }
 
 /* Animations */
